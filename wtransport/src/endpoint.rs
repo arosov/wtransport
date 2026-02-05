@@ -594,6 +594,7 @@ impl IncomingSessionFuture {
         Self::accept_from_connection(quic_connection).await
     }
 
+    /// Accepts a WebTransport session from a QUIC connection.
     pub async fn accept_from_connection(
         quic_connection: quinn::Connection,
     ) -> Result<SessionRequest, ConnectionError> {
